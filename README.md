@@ -1,4 +1,3 @@
-## Hi there 👋
 
 <!--
 **nice-ass/nice-ass** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -14,3 +13,10 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+## Licensing
+
+- Source code: GNU AGPL-3.0
+- Artwork in `assets/`: CC BY-SA 4.0
+
+See the respective LICENSE files for details.
