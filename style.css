@@ -22,7 +22,10 @@ a { color: inherit; }
 .brand { font-size: 2.8rem; font-weight: 900; letter-spacing: -.09em; text-decoration: none; }
 .brand span { color: var(--orange); }
 nav { display: flex; align-items: center; gap: clamp(14px, 2.8vw, 38px); }
-nav a, .top-cta {
+nav a {
+  font: 700 1.6rem var(--mono); letter-spacing: .06em; text-transform: uppercase; text-decoration: none;
+}
+.top-cta {
   font: .8rem var(--mono); letter-spacing: .06em; text-transform: uppercase; text-decoration: none;
 }
 nav a:hover, .prose a:hover, .buy a:hover, .faq a:hover { color: var(--orange); }
@@ -149,7 +152,7 @@ h1 em, h2 em { color: var(--orange); font-family: var(--serif); font-weight: 800
 @media (max-width: 760px) {
   .topbar { padding: 17px 6vw; flex-wrap: wrap; }
   nav { order: 3; width: 100%; justify-content: space-between; gap: 8px; }
-  nav a { font-size: .7rem; }
+  nav a { font-size: 1.4rem; font-weight: 700; }
   .top-cta { font-size: .7rem; padding: 10px; }
   .hero { min-height: 0; padding: 65px 7vw; grid-template-columns: 1fr; gap: 38px; }
   .hero h1 { font-size: clamp(4.5rem, 17vw, 7rem); }
