@@ -47,7 +47,7 @@ h1 em, h2 em { color: var(--orange); font-family: var(--serif); font-weight: 800
 .hero-lead { max-width: 340px; margin: 30px 0; font-size: 1.15rem; line-height: 1.55; }
 .button {
   min-width: 205px; display: inline-flex; align-items: center; justify-content: space-between;
-  gap: 28px; padding: 16px 19px; text-decoration: none; font: .8rem var(--mono);
+  gap: 28px; padding: 16px 19px; text-decoration: none; font: 1.6rem var(--mono);
   letter-spacing: .05em; transition: transform .18s ease;
 }
 .button:hover { transform: translateY(-3px); }
